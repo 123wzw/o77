@@ -1,0 +1,42 @@
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T01:09:25.095Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:09:25.099Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T01:09:28.217Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T01:09:28.219Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T01:09:28.219Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T01:09:28.219Z"}
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T01:19:28.828Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:19:28.831Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T01:19:30.127Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T01:19:30.128Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T01:19:30.129Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T01:19:30.129Z"}
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T01:20:10.907Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:20:10.909Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T01:20:11.909Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T01:20:11.913Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T01:20:11.913Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T01:20:11.914Z"}
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T01:21:12.794Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:21:12.796Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T01:21:13.298Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T01:21:13.300Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T01:21:13.300Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T01:21:13.300Z"}
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T01:21:34.096Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:21:34.110Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T01:21:35.863Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T01:21:35.869Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T01:21:35.870Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T01:21:35.870Z"}
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T01:22:06.739Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:22:06.741Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T01:22:07.303Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T01:22:07.305Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T01:22:07.306Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T01:22:07.306Z"}
+{"level":"info","message":"Starting Fingerprint Test Platform Backend...","timestamp":"2026-05-31T02:09:41.195Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T02:09:41.197Z"}
+{"level":"info","message":"Service container initialized successfully","timestamp":"2026-05-31T02:09:43.366Z"}
+{"level":"info","message":"Server is running on port 3001","timestamp":"2026-05-31T02:09:43.368Z"}
+{"level":"info","message":"Health check: http://localhost:3001/api/health","timestamp":"2026-05-31T02:09:43.368Z"}
+{"level":"info","message":"API Base: http://localhost:3001/api","timestamp":"2026-05-31T02:09:43.368Z"}

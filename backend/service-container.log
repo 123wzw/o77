@@ -1,0 +1,43 @@
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:09:25.099Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T01:09:25.100Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T01:09:25.101Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T01:09:28.216Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T01:09:28.217Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T01:09:28.217Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:19:28.831Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T01:19:28.832Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T01:19:28.832Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T01:19:30.126Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T01:19:30.126Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T01:19:30.126Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:20:10.910Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T01:20:10.910Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T01:20:10.910Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T01:20:11.906Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T01:20:11.907Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T01:20:11.908Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:21:12.798Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T01:21:12.799Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T01:21:12.799Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T01:21:13.296Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T01:21:13.297Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T01:21:13.297Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:21:34.114Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T01:21:34.115Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T01:21:34.116Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T01:21:35.854Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T01:21:35.856Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T01:21:35.858Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T01:22:06.741Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T01:22:06.742Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T01:22:06.742Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T01:22:07.301Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T01:22:07.302Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T01:22:07.302Z"}
+{"level":"info","message":"Initializing service container...","timestamp":"2026-05-31T02:09:41.198Z"}
+{"level":"info","message":"Database initialized","timestamp":"2026-05-31T02:09:41.204Z"}
+{"level":"info","message":"FingerprintScoring initialized","timestamp":"2026-05-31T02:09:41.204Z"}
+{"level":"info","message":"BotDetector initialized","timestamp":"2026-05-31T02:09:41.205Z"}
+{"level":"info","message":"BrowserCluster initialized","timestamp":"2026-05-31T02:09:43.365Z"}
+{"level":"info","message":"CrawlerController initialized","timestamp":"2026-05-31T02:09:43.366Z"}
+{"level":"info","message":"All services initialized successfully","timestamp":"2026-05-31T02:09:43.366Z"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"collector.d.ts","sourceRoot":"","sources":["../../src/fingerprint/collector.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAE,MAAM,sBAAsB,CAAC;AAEvD,eAAO,MAAM,kCAAkC,GAAI,WAAW,MAAM,EAAE,WAAW,MAAM,KAAG,MA4XzF,CAAC;AAEF,wBAAsB,kBAAkB,CACtC,IAAI,EAAE,GAAG,EACT,SAAS,EAAE,MAAM,EACjB,SAAS,EAAE,MAAM,EACjB,OAAO,GAAE,MAAc,GACtB,OAAO,CAAC,eAAe,CAAC,CAoB1B"}
